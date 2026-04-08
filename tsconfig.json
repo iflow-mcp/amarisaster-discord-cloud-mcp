@@ -1,14 +1,1 @@
-{
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "ESNext",
-    "moduleResolution": "bundler",
-    "strict": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "lib": ["ES2022"],
-    "types": ["@cloudflare/workers-types"]
-  },
-  "include": ["src/**/*.ts"],
-  "exclude": ["node_modules"]
-}
+{"compilerOptions": {"target": "ES2022", "module": "ESNext", "moduleResolution": "bundler", "outDir": "./dist", "rootDir": "./src", "strict": false, "esModuleInterop": true, "skipLibCheck": true, "lib": ["ES2022"], "types": ["@cloudflare/workers-types", "node"]}, "include": ["src/stdio.ts"], "exclude": ["node_modules"]}
